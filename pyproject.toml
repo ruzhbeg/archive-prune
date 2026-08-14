@@ -1,0 +1,9 @@
+[project]
+name = "archive-prune"
+version = "0.1.0"
+description = "Age-based archive pruning with a newest-N retention floor"
+authors = [{ name = "ruzhbeg" }]
+requires-python = ">=3.9"
+
+[project.scripts]
+archive-prune = "archive_prune:main"
